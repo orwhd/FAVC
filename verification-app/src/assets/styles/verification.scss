@@ -1,0 +1,78 @@
+// 全局验证页面样式 - 谷歌人机验证风格
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Roboto', 'Helvetica', 'Arial', sans-serif;
+  background-color: #f5f5f5;
+  color: #202124;
+  line-height: 1.4;
+}
+
+// Element Plus 样式覆盖
+.el-message {
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1) !important;
+  border-radius: 4px !important;
+  min-width: 380px !important;
+  
+  &.el-message--success {
+    background-color: #e6f4ea !important;
+    border-color: #e6f4ea !important;
+    
+    .el-message__content {
+      color: #0d652d !important;
+    }
+  }
+  
+  &.el-message--error {
+    background-color: #fce8e6 !important;
+    border-color: #fce8e6 !important;
+    
+    .el-message__content {
+      color: #c5221f !important;
+    }
+  }
+}
+
+.el-message__content {
+  font-size: 14px !important;
+  font-weight: 400 !important;
+}
+
+// 响应式设计
+@media (max-width: 768px) {
+  .verification-container {
+    padding: 20px 15px;
+  }
+  
+  .question-text {
+    font-size: 16px;
+  }
+  
+  .el-message {
+    min-width: 300px !important;
+  }
+}
+
+// 滚动条样式
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f3f4;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #dadce0;
+  border-radius: 4px;
+  
+  &:hover {
+    background: #c6c9ce;
+  }
+}
